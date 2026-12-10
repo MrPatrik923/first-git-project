@@ -1,3 +1,3 @@
-status=OK
+status=ERROR
 description=Начальное состояние проверки
 note=Дополнительная информация о проверке
